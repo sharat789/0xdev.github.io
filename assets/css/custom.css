@@ -401,3 +401,24 @@
     padding: 2rem 1rem;
     text-align: center;
 }
+
+/* Layout gutter: one consistent side padding (matches the header's 20px)
+   so content never touches the screen edge on mobile. */
+.main {
+    box-sizing: border-box;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.postWrapper {
+    padding-left: 0;
+    padding-right: 0;
+}
+/* Long code lines scroll horizontally instead of being cut off. */
+.postContent pre {
+    overflow-x: auto;
+}
+@media screen and (max-width: 600px) {
+    .indexHeader {
+        font-size: 2.4em;
+    }
+}
